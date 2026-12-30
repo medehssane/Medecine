@@ -2389,13 +2389,14 @@ document.addEventListener('submit', e => {
     toast('حدث خطأ: ' + (err.message || 'غير معروف'), 'err');
   }
 });
-
+patch-before-boot.js
 /* ================ Boot ================ */
 try{ render(); }
 catch(err){
   console.error('Boot error:', err);
   document.getElementById('app').innerHTML =
     '<div class="auth-wrap"><div class="card pending-card"><h2>خطأ في التشغيل</h2><p>' + esc(err.message) + '</p></div></div>';
+patch-before-boot.js
 }
 </script>
 </body>
